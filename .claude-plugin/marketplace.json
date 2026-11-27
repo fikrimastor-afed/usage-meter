@@ -1,0 +1,5 @@
+{
+  "name": "usage-meter",
+  "owner": { "name": "fikrimastor-afed" },
+  "plugins": [{ "name": "usage-meter", "source": "./" }]
+}

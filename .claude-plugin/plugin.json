@@ -1,0 +1,1 @@
+{ "name": "usage-meter", "version": "0.1.0", "description": "Shows Claude plan usage (weekly and 5-hour limits with reset countdowns), output token/s and context use as a row of chips above the prompt", "types": "./types/index.d.ts" }
